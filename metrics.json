@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.9806,
+  "macro_f1": 0.9804,
+  "test_images": 360,
+  "errors": 7,
+  "best_params": {
+    "model__C": 5,
+    "model__gamma": 0.005
+  },
+  "pca_components_for_95pct_variance": 40
+}
